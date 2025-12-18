@@ -25,4 +25,4 @@ cd examen_html
 ```bash
 code ..
 ```
-and the project will open.
+and the project will open
